@@ -134,19 +134,6 @@ flowchart TB
 
 ---
 
-## 🖼️ Demonstração
-
-> **Nota para atualização do portfólio:** Crie uma pasta `docs/screenshots/` e substitua os placeholders abaixo pelas capturas reais do sistema (com dados fictícios/de teste).
-
-| Tela | Preview |
-|---|---|
-| **Listagem e Alertas Preventivos** | `![Listagem de Casos](docs/screenshots/01-listagem-alertas.png)` |
-| **Painel do Caso & Linha do Tempo** | `![Painel do Caso](docs/screenshots/02-painel-caso.png)` |
-| **Painel Gerencial & Indicadores** | `![Painel Gerencial](docs/screenshots/03-painel-gerencial.png)` |
-| **Quadro Situacional em PDF (A4 Paisagem)** | `![PDF Quadro Situacional](docs/screenshots/04-pdf-quadro.png)` |
-
----
-
 ## ⚙️ Configuração Local (Desenvolvimento)
 
 1. **Backend:**
